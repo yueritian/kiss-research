@@ -1,0 +1,19 @@
+# Local environments and credentials
+.env
+.env.*
+.venv/
+venv/
+
+# Python and editor/OS artifacts
+__pycache__/
+*.py[cod]
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Keep study data and generated outputs out of this skill repository
+/data/
+/qc/
+/result/
+/work/
