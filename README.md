@@ -2,94 +2,60 @@
 
 **English** | [简体中文](README.zh-CN.md)
 
-A personal skill for paper research, writing, review, and revision. Start from the current stage, keep the argument connected to evidence, and make analysis and figures traceable.
+<p align="center">
+  <img src="assets/kiss-research-logo.png" alt="Kiss Research — Simplify the process, not the science." width="900">
+</p>
+
+A six-stage research workflow for AI assistants, from a focused question to a journal-ready manuscript. Kiss Research connects literature, data, analysis, writing, and revision in one clear process.
+
+The instructions are plain Markdown and independent of any model provider. Use them with an assistant that can read project files and perform the research tasks you need.
 
 ## Workflow
 
-```text
-Research goal + related studies
-              ↓
-Workspace data check + summaries + baseline
-              ↓
-Outline approval → analysis and writing
-                            ↓
-                       Review ⇄ Revise
-                            ↓ manuscript ready
-Journal selection → target approval → official requirements → adaptation
-```
-
-If the data cannot answer the question, return to the research goal. Obtain outline approval before drafting a full manuscript. Discuss major changes to the question or design; continue ordinary authorized work without repeated confirmation.
-
-## What it standardizes
-
-- **Clear arguments:** connect questions, concepts, measurements, methods, findings, and conclusions.
-- **Natural academic prose:** replace empty transitions, repetitive summaries, and self-praise with specific findings and explanations.
-- **Recent, grounded literature:** prioritize the most recent three years; retain necessary foundational theory, original methods, and directly relevant earlier studies. Distinguish metadata checks, abstract/full-text reading, and claim support.
-- **Readable figures:** draw.io for inclusion/exclusion and similar flow diagrams; Python for every statistical plot, including results computed in R.
-- **Stepwise analysis:** main.py, step01.py, step02.py, and matching QC/results. Python invokes R when needed.
-- **Proportionate review:** actionable comments, preserved versions, and explicit completion criteria, without endlessly adding models or checks.
-- **Journal adaptation:** obtain and save official instructions after target approval, then adapt and verify the manuscript.
-
-## Repository layout
+| Stage | Focus | Deliverable |
+|---|---|---|
+| **1. Research goal** | Search related studies and identify what remains unanswered | A focused question and comparison with the closest work |
+| **2. Data support** | Inspect workspace data, variables, inclusion criteria, summaries, and baseline | A concise account of what the data can answer |
+| **3. Outline and writing** | Approve the argument, complete analyses, and write from actual findings | A coherent manuscript with essential figures and tables |
+| **4. Review** | Assess the argument, evidence, methods, citations, and presentation | Actionable review comments |
+| **5. Revision** | Resolve substantive issues, preserve versions, and recheck affected work | A consistent manuscript ready for journal selection |
+| **6. Journal adaptation** | Confirm a target and obtain its official author instructions | A manuscript and supporting files matched to the journal |
 
 ```text
-kiss-research/
-├── README.md                         English landing page
-├── README.zh-CN.md                   Chinese landing page
-├── SKILL.md                          English runtime entry
-├── SKILL.zh-CN.md                    Chinese counterpart
-├── agents/openai.yaml                Display metadata
-└── references/
-    ├── research-writing.md           Research and writing
-    ├── research-writing.zh-CN.md
-    ├── analysis-figures.md           Data, code, QC, and figures
-    ├── analysis-figures.zh-CN.md
-    ├── review-journal.md             Review, revision, and journals
-    └── review-journal.zh-CN.md
+Question + literature → Data support → Approved outline → Analysis + writing
+                             ↑                                  ↓
+                       Refine the question                Review ⇄ Revise
+                                                                ↓
+                                        Confirm journal → Obtain requirements → Adapt
 ```
 
-[Read the skill](SKILL.md) · [Research and writing](references/research-writing.md) · [Analysis and figures](references/analysis-figures.md) · [Review and journals](references/review-journal.md)
+Start from the stage that fits the current project. Outline approval comes before full drafting; journal confirmation comes before target-specific adaptation.
 
-SKILL.md is the entry loaded by the host. Chinese counterparts describe the same rules and link to Chinese references; they are not additional skills. Use the requested conversation and manuscript language; an English homepage does not require English papers.
+## Research principles
 
-## Use
+- **Make the argument visible.** Connect questions, concepts, measurements, methods, findings, and conclusions.
+- **Write from findings.** Use specific observations and explanations. State meaningful limitations where they help interpretation, with the main result remaining clear.
+- **Use relevant, verifiable literature.** Prioritize the latest three years while retaining essential foundational, methodological, and directly relevant earlier studies. Track what each source supports.
+- **Make the analysis traceable.** Keep sample definitions, model progression, structured results, figures, and prose aligned.
+- **Make review useful.** State the location, evidence, impact, and concrete revision for each issue. Close the loop once substantive issues are resolved.
 
-This is an **instruction-only skill**, not a ready-made statistical pipeline. It guides the assistant in building and checking the actual study's code and outputs. No paper data, completed analyses, example results, or prewritten main.py are bundled.
+## Figures and analysis code
 
-For local review, ask your assistant to read this repository's SKILL.md by its workspace path. That does not install it.
+| Item | Standard |
+|---|---|
+| Inclusion/exclusion and research flow diagrams | draw.io, with editable .drawio source |
+| Statistical plots | Python, using actual structured analysis results |
+| R-based methods | Invoked by Python; results return to Python for plotting |
+| Execution | main.py for the full pipeline or selected step numbers |
+| Step outputs | step01.py, step02.py, etc., each with matching QC and results |
 
-Once this repository has been published, a Codex environment with the built-in installer can use:
-
-```text
-Use $skill-installer to install the skill from https://github.com/yueritian/kiss-research.
-```
-
-After installation:
-
-```text
-Use $kiss-research to evaluate this research question and the data in my workspace.
-First check closely related studies and data support. Present a clear outline
-for approval before drafting the full paper.
-```
-
-For a review-only task:
-
-```text
-Use $kiss-research to review this manuscript objectively. Report actionable
-issues and the scope checked; do not edit the manuscript or analysis files.
-```
-
-Host support and installation locations can vary. See the [official Codex skills guide](https://learn.chatgpt.com/docs/build-skills) for current setup instructions.
-
-## Research project layout
-
-The four-folder requirement applies to **a paper's project**, not to this skill repository:
+A research project uses four top-level folders:
 
 ```text
 paper-project/
 ├── data/                  Source material and processed data
 ├── code/
-│   ├── main.py            Pipeline and selected-step entry
+│   ├── main.py            Full pipeline or selected steps
 │   ├── step01.py
 │   └── step02.py
 ├── qc/
@@ -101,16 +67,41 @@ paper-project/
     └── delivery/          Manuscripts, reviews, references, journal instructions
 ```
 
-Each code/stepNN.py corresponds to qc/stepNN/ and result/stepNN/. Step count depends on the study, not on the six workflow stages. Report missing dependencies; stop dependent steps on critical QC failures. Preserve source data and accepted versions.
+Program steps follow the study's actual analysis plan. Keep essential baseline and result displays in the manuscript and use supplements for supporting detail.
 
-## Scope and boundaries
+## Use with your assistant
 
-- Search literature through currently available web channels. External connectors, accounts, API keys, and paid services are not configured by this repository.
-- Use methods, software, and document tools appropriate to the task; a skill file does not establish installed or working dependencies.
-- Respect authorization: review-only work does not authorize editing; adaptation does not authorize submission or editor contact.
-- Bulk file/directory deletion is prohibited, including loops that bypass this limit. Delete only one explicit file at a time when needed; ask the user to handle bulk or directory deletion manually.
-- No dataset, field, journal family, plot range, or acceptance probability is prescribed.
+Add the repository as a skill in your assistant's supported format, or ask it to read [SKILL.md](SKILL.md) from the workspace. The entry links to the reference needed for each stage. Web search, data access, code execution, and document tools come from the environment you use.
 
-## License
+Example: start or continue a study
 
-A license has not yet been selected for this review draft.
+```text
+Read Kiss Research's SKILL.md and follow its workflow for this project.
+Check related research and the data in my workspace. Explain what the data
+can support, then propose a clear outline for approval before drafting.
+```
+
+Example: review a manuscript
+
+```text
+Use Kiss Research to review this manuscript objectively. Give specific,
+evidence-based revisions. Keep this task within review-only scope.
+```
+
+## Skill files
+
+```text
+kiss-research/
+├── README.md / README.zh-CN.md
+├── SKILL.md / SKILL.zh-CN.md
+├── assets/
+│   └── kiss-research-logo.png
+└── references/
+    ├── research-writing.md / research-writing.zh-CN.md
+    ├── analysis-figures.md / analysis-figures.zh-CN.md
+    └── review-journal.md / review-journal.zh-CN.md
+```
+
+[Skill entry](SKILL.md) · [Research and writing](references/research-writing.md) · [Analysis and figures](references/analysis-figures.md) · [Review and journals](references/review-journal.md)
+
+English and Chinese files carry the same research rules. Choose the conversation and manuscript language to suit the project.

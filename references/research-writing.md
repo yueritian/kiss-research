@@ -25,6 +25,7 @@ Initially perform necessary summaries and baseline analysis. Run further models 
 ## 3. Outline approval
 
 Present a logical outline that makes the following visible:
+
 - The question and why it is worth answering.
 - How concepts are measured and how data and methods answer the question.
 - Which question each results section answers and which tables/figures it needs.
@@ -40,9 +41,21 @@ Distinguish existing findings from analyses still planned. Reuse valid prior app
 - Discussion explains findings, links them to prior understanding, and states evidence-supported implications. Conclusions answer the question. Keep description, association, causation, and practical recommendations distinct; do not present untested interventions as effective.
 - Remove empty self-evaluation such as claims that the paper's progression makes its conclusions well structured. Replace it with a concrete population, comparison, finding, or explanation.
 - Trim uninformative transitions, repetitive summaries, and slogans. Preserve precise terms and necessary qualifications; mechanical synonym replacement or universal sentence shortening is not editing judgment.
-- State limitations accurately, proportionately, and coherently. They should not displace results and discussion, nor be hidden to make the paper less defensive.
 - Evaluate empirical contributions through specific added knowledge. Do not demand a new theory from every empirical paper or add datasets, models, and significant results merely to suggest novelty.
 
 Place baseline information and tables/figures essential to the main conclusion in the manuscript; supplements hold additional detail. Follow the analysis specification for figures. Language, length, sections, and style follow user and journal needs rather than a default journal family.
+
+## 5. Avoiding defensive writing
+
+Organize the manuscript around the research question and its answer: **finding → evidence → interpretation → necessary qualification**.
+
+- State the main finding explicitly before explaining what it means. Give effect sizes, direction, uncertainty, and context as relevant; let readers see the result and the scope together.
+- Use precise qualifications such as “was associated with” for observational evidence. Repeated disclaimers about causation add little when the wording already expresses the correct inference.
+- Explain design restrictions, sample definitions, measurement limits, and preregistration status in the appropriate methods or limitations sections. Repeat a restriction near a finding only when it materially changes that finding's interpretation.
+- Replace blanket self-dismissal, such as saying a study is “merely exploratory” or that no clear conclusion can be drawn despite informative findings, with the specific finding and the actual source of uncertainty.
+- Keep material limitations visible. Every important qualification should explain which inference it affects, why, and how the reader should interpret the result; avoid boilerplate lists of everything the study did not attempt.
+- Keep workflow logs, tool availability, and verification status in the research records. The paper communicates the evidence and the methodological details relevant to judging it.
+
+Review the abstract, result headings, opening discussion, and conclusion together. They should express the same evidence-supported answer, with qualifications that refine rather than obscure it.
 
 Complete writing when the outline is approved, the manuscript answers its questions, major claims trace to results or literature, and figures match the text. Record unresolved checks before review. A request for only an outline or local edit ends at that requested scope.

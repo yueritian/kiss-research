@@ -1,7 +1,7 @@
 ---
 name: kiss-research
 description: >-
-  Guide data-based paper research, writing, review, revision, and journal adaptation using a personal six-stage workflow. Use for new studies or existing manuscripts, code, and reviewer comments, with draw.io flow diagrams, Python statistical plots, and stepwise QC. Not for ordinary non-paper writing.
+  Guide data-based paper research, writing, review, revision, and journal adaptation using a structured six-stage workflow. Use for new studies or existing manuscripts, code, and reviewer comments, with draw.io flow diagrams, Python statistical plots, and stepwise QC. Not for ordinary non-paper writing.
 ---
 
 # Kiss Research
@@ -33,12 +33,12 @@ Identify the goal, available material, current stage, and authorized scope. Star
 | Data, variables, baseline, models, code, R calls, QC, statistical tables, or any paper figure | [Analysis, figures, and engineering](references/analysis-figures.md) |
 | Review, revision loops, completion, journals, or author-instruction adaptation | [Review, revision, and journals](references/review-journal.md) |
 
-Load references needed by a cross-cutting task, not every reference for every request. Language-only editing does not require the entire analysis specification. Use available document tools and appropriate layout checks for actual Word/PDF artifacts; this skill does not replace those tools. Communicate and write the manuscript in the requested language.
+Load references needed by a cross-cutting task, not every reference for every request. Language-only editing does not require the entire analysis specification. Use the environment's document tools and appropriate layout checks for actual Word/PDF artifacts. Communicate and write the manuscript in the requested language.
 
 ## Boundaries and continuity
 
 - Ground research prose in actual data and inspectable sources. Separate facts, inferences, recommendations, unresolved items, and verified scope; expected findings, abstracts, and old checks are not current independent verification.
-- External literature connectors are deferred. Search using channels actually available now. A skill file does not establish a working tool connection. Do not install connectors or request accounts/API keys without a new user instruction to resume integration.
+- Search literature through the available web or database channels and record the sources used. Configure external services or accounts only when the user requests that setup.
 - The four-directory layout is for research projects, not for reorganizing this skill. Use data/code/qc/result for new or authorized reorganizations; inventory and reference existing projects in place unless reorganization is authorized.
 - Bulk deletion of files or directories is prohibited, including loops used to evade that restriction. A necessary deletion may address only one explicit file at a time. Stop and ask the user to handle bulk or directory deletion manually. Preserve raw data and historical deliverables; do not clean them automatically.
 - External sharing, contacting editors, and submission require explicit authorization. Journal selection, downloading requirements, and local adaptation do not confer it.

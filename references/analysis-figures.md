@@ -6,7 +6,7 @@
 
 Actually read workspace data and the relevant questionnaire, dictionary, coding, and sampling documentation. Check official information when needed for public datasets. Inspect years/versions, meaning and direction, routing and eligibility, missing codes, duplicates, units, comparison groups, and inference conditions relevant to the method.
 
-Distinguish raw records, included participants, valid responses for each item, and model-complete samples. Do not count repeated observations as additional independent people, treat nested groups as mutually exclusive, or mix units. Where relevant, check survey weights, clustering, stratification, and cross-period comparability. An effective sample size describing weight variability does not replace design-based variance. Select filters, groups, and methods for the study; do not freeze case-specific parameters.
+Distinguish raw records, included participants, valid responses for each item, and model-complete samples. Do not count repeated observations as additional independent people, treat nested groups as mutually exclusive, or mix units. Where relevant, check survey weights, clustering, stratification, and cross-period comparability. An effective sample size describing weight variability does not replace design-based variance. Select filters, groups, and methods for the current question and data.
 
 Produce necessary summaries and baseline information. Explain concisely: data source, who is included, what is measured, what can be answered, and key limits. Attach valid denominators to actual numbers; keep detailed logs out of chat. Classify support as sufficient, partial, or insufficient. Return material changes to the goal or comparisons for discussion.
 

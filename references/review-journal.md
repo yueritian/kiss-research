@@ -13,7 +13,7 @@ Review matters relevant to the central question:
 - Whether selection, variables, missingness, effective analysis counts, model progression, inference, and robustness support the claims.
 - Whether prose, code, results, displays, abstract, and conclusion agree, and discussion/recommendations have evidence.
 - Whether sources are genuine, directly support claims, meet recency arrangements, and have honestly recorded reading status.
-- Whether emphasis, language, and displays are clear without empty prose, repetition, or defensive qualifications displacing findings.
+- Whether the main findings are explicit and supported, with precise qualifications in the appropriate places; apply the defensive-writing check in the writing reference.
 
 Classify issues as required, suggested, or for discussion by material impact. Give location, observation/evidence, consequence, and a concrete change. Ask only for current decisions. Judge empirical contributions without demanding a new theory from every paper. Do not add databases/models merely for novelty, guarantee acceptance, or invent acceptance probabilities.
 
@@ -33,7 +33,7 @@ If substantive problems remain, elapsed time, budget, or many rounds are not evi
 
 ## 3. Journal selection
 
-After the content is ready, screen journals for this request's target level, topic, article type, and risk preference. Ask only when an unknown target materially affects selection. A conservative choice in one past project is not a fixed preference for every future submission.
+After the content is ready, screen journals for this request's target level, topic, article type, and risk preference. Ask only when an unknown target materially affects selection. Set the submission strategy from the current goal and risk preference.
 
 Actually inspect official journal information, recent comparable papers, submission routes, and applicable requirements. Name ranking systems and editions/years precisely; AMI inclusion, restricted-scope core lists, Peking University core journals, and CSSCI are not interchangeable. Explain fit and risk from evidence; a general journal is not guaranteed acceptance.
 
