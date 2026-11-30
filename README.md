@@ -14,15 +14,15 @@ The instructions are plain Markdown and independent of any model provider. Use t
 
 | Stage | Focus | Deliverable |
 |---|---|---|
-| **1. Research goal** | Search related studies and identify what remains unanswered | A focused question and comparison with the closest work |
-| **2. Data support** | Inspect workspace data, variables, inclusion criteria, summaries, and baseline | A concise account of what the data can answer |
+| **1. Research goal** | Search related studies, identify open questions, and select methodological references | A focused question and relevant research and methods to benchmark |
+| **2. Data support** | Inspect data and method fit, then produce summaries and baseline | What the data can answer and how reference methods will be adapted |
 | **3. Outline and writing** | Approve the argument, complete analyses, and write from actual findings | A coherent manuscript with essential figures and tables |
 | **4. Review** | Assess the argument, evidence, methods, citations, and presentation | Actionable review comments |
 | **5. Revision** | Resolve substantive issues, preserve versions, and recheck affected work | A consistent manuscript ready for journal selection |
 | **6. Journal adaptation** | Confirm a target and obtain its official author instructions | A manuscript and supporting files matched to the journal |
 
 ```text
-Question + literature → Data support → Approved outline → Analysis + writing
+Question + literature → Data + method fit → Approved outline → Analysis + writing
                              ↑                                  ↓
                        Refine the question                Review ⇄ Revise
                                                                 ↓
@@ -33,6 +33,7 @@ Start from the stage that fits the current project. Outline approval comes befor
 
 ## Research principles
 
+- **Benchmark methods before execution.** Find a few comparable studies or use user-specified references. Examine their methods, map the requirements to the project's data, and turn justified adaptations into analysis steps and QC. [Methodology workflow](references/research-writing.md#2-methodology-benchmarking-and-data-fit).
 - **Make the argument visible.** Connect questions, concepts, measurements, methods, findings, and conclusions.
 - **Write from findings.** Use specific observations and explanations. State meaningful limitations where they help interpretation, with the main result remaining clear.
 - **Use relevant, verifiable literature.** Prioritize the latest three years while retaining essential foundational, methodological, and directly relevant earlier studies. Track what each source supports.
@@ -77,8 +78,9 @@ Example: start or continue a study
 
 ```text
 Read Kiss Research's SKILL.md and follow its workflow for this project.
-Check related research and the data in my workspace. Explain what the data
-can support, then propose a clear outline for approval before drafting.
+Check related research and benchmark comparable methods, or use the references
+I specify. Map those methods to my workspace data, explain the adaptations,
+then propose a clear outline for approval before the main analyses and drafting.
 ```
 
 Example: review a manuscript

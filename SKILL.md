@@ -1,7 +1,7 @@
 ---
 name: kiss-research
 description: >-
-  Guide data-based paper research, writing, review, revision, and journal adaptation using a structured six-stage workflow. Use for new studies or existing manuscripts, code, and reviewer comments, with draw.io flow diagrams, Python statistical plots, and stepwise QC. Not for ordinary non-paper writing.
+  Guide data-based paper research, methodology benchmarking, writing, review, revision, and journal adaptation using a structured six-stage workflow. Use for new studies or existing manuscripts, code, and reviewer comments, with draw.io flow diagrams, Python statistical plots, and stepwise QC. Not for ordinary non-paper writing.
 ---
 
 # Kiss Research
@@ -13,13 +13,14 @@ description: >-
 Identify the goal, available material, current stage, and authorized scope. Start where the current task needs work; do not restart an entire study merely because an existing manuscript is being handed over. Return to earlier stages when a material gap requires it.
 
 ```text
-1 Goal + literature → 2 Data support + baseline → 3 Approved outline, analysis, writing
+1 Goal + literature → 2 Data + method fit → 3 Approved outline, analysis, writing
         ↑                        │                                ↓
         └── unsupported question ┘                         4 Review ⇄ 5 Revise
                                                                   ↓ ready
                                 6 Confirm journal → obtain instructions → adapt
 ```
 
+- Before analysis coding or statistical execution, examine a small set of comparable methodological references, found online or specified by the user. Match their actual methods to the project's data and record what will be adopted or adapted; reuse a valid existing benchmark. See the research-and-writing reference.
 - Obtain outline approval before drafting a full manuscript. Existing approval remains valid unless the question or framework changes materially.
 - Start target-specific adaptation after the user confirms the journal; actually obtain and save its official requirements.
 - Complete necessary, reversible work already authorized without repeated permission requests. Analysis-only or review-only scope stays read-only. An authorized full revision loop can continue through review, changes, and verification until its completion criteria are met.
@@ -29,7 +30,7 @@ Identify the goal, available material, current stage, and authorized scope. Star
 
 | Current task | Required reference |
 |---|---|
-| Topic, related studies, citations, concepts, measurement, outline, abstract, or prose | [Research and writing](references/research-writing.md) |
+| Topic, related studies, methodology benchmarking, citations, concepts, measurement, outline, abstract, or prose | [Research and writing](references/research-writing.md) |
 | Data, variables, baseline, models, code, R calls, QC, statistical tables, or any paper figure | [Analysis, figures, and engineering](references/analysis-figures.md) |
 | Review, revision loops, completion, journals, or author-instruction adaptation | [Review, revision, and journals](references/review-journal.md) |
 

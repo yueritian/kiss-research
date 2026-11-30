@@ -14,20 +14,36 @@ Keep queries, intervals, search dates, sources, success/failure status, and scre
 
 Track discovery, metadata verification, abstract reading, full-text reading, and support for a particular claim separately. Seek the full text of directly relevant studies; abstracts and secondary accounts support only what was actually available. A resolvable DOI does not validate a claim. Map key citations to supported sentences or arguments, retaining URLs and locators such as pages or sections. A failed channel is not a zero-hit search, and an unavailable paper is not a paper read in full.
 
-Complete this stage with a concise goal, a comparison of the closest studies, and source records. Continue to data checks when the question and rationale are clear; revise the goal if real data cannot support it.
+Complete this stage with a concise goal, a comparison of the closest studies, selected methodological references, and source records. Continue to data checks when the question and rationale are clear; revise the goal if real data cannot support it.
 
-## 2. Connecting data to the argument
+## 2. Methodology benchmarking and data fit
 
-For actual data reading, summaries, models, or figures, read [the analysis specification](analysis-figures.md). Define concepts and dimensions before mapping them to survey items or indicators. Explain item meaning, direction, eligible respondents, and conceptual coverage; do not build conclusions from variable names alone.
+Before writing analysis code or running statistical analyses, select a small set of methodologically comparable studies through web searches, or use references specified by the user. Prioritize comparable study designs, measurement problems, data structures, and analytical goals rather than topic similarity alone. Necessary original methods and foundational guidance can predate the recent-literature window.
 
-Initially perform necessary summaries and baseline analysis. Run further models under the approved analysis plan. The question, framework, methods, and findings must support one another. Missing core measurements cannot be repaired simply by adding models.
+Read the relevant methods in the original papers and, where needed, their supplements or available code. Record pages, sections, and versions. Analyze how the approach works rather than listing model names or summarizing findings. User-specified references receive the same assessment of methods and fit; previously documented, still-relevant benchmarking can be reused.
+
+For each approach, examine the relevant elements:
+
+- **Design and sample:** study design, analysis unit, eligibility, comparisons, sampling, clustering, and repeated observations.
+- **Measurement and preparation:** concept definitions, item/variable mapping, coding, missingness, transformations, and weights.
+- **Analysis logic:** the question or estimand, method assumptions, reference groups, model progression, effect measures, and uncertainty.
+- **Verification:** applicable diagnostics, multiplicity, sensitivity/robustness analyses, and the evidence used to support interpretation.
+- **Execution:** required inputs, software, computational demands, and reproducible implementation details.
+
+Map these choices to the actual project. Inspect the available data and documentation to determine whether the necessary measurements, sample information, and assumptions are supported. Explain which choices will be adopted, adapted, or omitted and why. Define concepts before mapping indicators and explain item meaning, direction, eligibility, and conceptual coverage. Borrowing a published method must serve the research question rather than replace it. Missing core measurements cannot be repaired simply by adding models.
+
+Save a concise `result/delivery/methodology-benchmark.md`, or extend an equivalent existing record. For every material choice, record the source and locator, its actual method and conditions, the project's matching data/variables, the adoption/adaptation decision with reasons, and the planned analysis step and QC. Give the user the main choices and rationale briefly; keep the full comparison in that record.
+
+Data inventory and read-only inspection can establish feasibility before the benchmark is complete. Begin analysis programming and statistical execution once the relevant source methods have been examined, their data requirements checked, and the project's approach and checks specified. For data, summaries, models, or figures, also read [the analysis specification](analysis-figures.md).
+
+Include benchmarking conclusions in the existing analysis plan and outline approval process rather than adding a separate approval for every paper. Resolve material unsupported assumptions or changes to the question/design before execution. For an established project, update the comparison when a material method changes; language editing, layout work, and local reviews do not require restarting it.
 
 ## 3. Outline approval
 
 Present a logical outline that makes the following visible:
 
 - The question and why it is worth answering.
-- How concepts are measured and how data and methods answer the question.
+- How concepts are measured, how reference methods are adapted, and how data and methods answer the question.
 - Which question each results section answers and which tables/figures it needs.
 - How discussion explains findings against prior work and how the conclusion resolves the question.
 

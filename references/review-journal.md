@@ -10,6 +10,7 @@ For data, models, figures, or code, read [analysis requirements](analysis-figure
 
 Review matters relevant to the central question:
 - Whether the question matters, its distinction from the closest work is concrete, and concepts, measurement, methods, and comparisons fit.
+- Whether selected methodological references were examined in detail, adoption/adaptation decisions fit the actual data, and executed steps/QC match the documented approach.
 - Whether selection, variables, missingness, effective analysis counts, model progression, inference, and robustness support the claims.
 - Whether prose, code, results, displays, abstract, and conclusion agree, and discussion/recommendations have evidence.
 - Whether sources are genuine, directly support claims, meet recency arrangements, and have honestly recorded reading status.

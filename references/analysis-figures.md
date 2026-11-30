@@ -8,6 +8,10 @@ Actually read workspace data and the relevant questionnaire, dictionary, coding,
 
 Distinguish raw records, included participants, valid responses for each item, and model-complete samples. Do not count repeated observations as additional independent people, treat nested groups as mutually exclusive, or mix units. Where relevant, check survey weights, clustering, stratification, and cross-period comparability. An effective sample size describing weight variability does not replace design-based variance. Select filters, groups, and methods for the current question and data.
 
+### Methodology readiness
+
+Before analysis programming or statistical execution, complete the [methodology benchmarking and data-fit comparison](research-writing.md#2-methodology-benchmarking-and-data-fit). Establish the source methods, data requirements, project-specific adaptations, and planned steps/QC. Read-only inventory and feasibility inspection may precede that comparison; an established project can reuse valid records. Address material unsupported method requirements before proceeding.
+
 Produce necessary summaries and baseline information. Explain concisely: data source, who is included, what is measured, what can be answered, and key limits. Attach valid denominators to actual numbers; keep detailed logs out of chat. Classify support as sufficient, partial, or insufficient. Return material changes to the goal or comparisons for discussion.
 
 ## 2. Four directories and step correspondence
