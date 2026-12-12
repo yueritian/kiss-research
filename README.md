@@ -35,10 +35,11 @@ Start from the stage that fits the current project. Outline approval comes befor
 
 - **Benchmark methods before execution.** Find a few comparable studies or use user-specified references. Examine their methods, map the requirements to the project's data, and turn justified adaptations into analysis steps and QC. [Methodology workflow](references/research-writing.md#2-methodology-benchmarking-and-data-fit).
 - **Make the argument visible.** Connect questions, concepts, measurements, methods, findings, and conclusions.
-- **Write from findings.** Use specific observations and explanations. State meaningful limitations where they help interpretation, with the main result remaining clear.
+- **Reason from evidence.** Present relevant observations and support before drawing a measured conclusion. Keep abstract and manuscript claims consistent, with meaningful qualifications in the appropriate places.
+- **Write naturally and clearly.** Develop orderly points in connected prose, with specific explanations and the technical detail needed to understand the research.
 - **Use relevant, verifiable literature.** Prioritize the latest three years while retaining essential foundational, methodological, and directly relevant earlier studies. Track what each source supports.
 - **Make the analysis traceable.** Keep sample definitions, model progression, structured results, figures, and prose aligned.
-- **Make review useful.** State the location, evidence, impact, and concrete revision for each issue. Close the loop once substantive issues are resolved.
+- **Make review useful.** Focus on issues that affect the argument, evidence, or clarity; give their location, basis, impact, and concrete revision. Keep optional stylistic preferences proportionate and close the loop once substantive issues are resolved.
 
 ## Figures and analysis code
 

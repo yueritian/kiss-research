@@ -8,7 +8,8 @@ Set the review scope from the actual manuscript and request. Review-only work re
 
 For data, models, figures, or code, read [analysis requirements](analysis-figures.md). For concepts, citations, or prose, read the relevant parts of [research and writing](research-writing.md). If source data, code, or full text is unavailable, state the gap rather than presenting internal manuscript consistency as an independent rerun.
 
-Review matters relevant to the central question:
+Assess the points relevant to the central research question:
+
 - Whether the question matters, its distinction from the closest work is concrete, and concepts, measurement, methods, and comparisons fit.
 - Whether selected methodological references were examined in detail, adoption/adaptation decisions fit the actual data, and executed steps/QC match the documented approach.
 - Whether selection, variables, missingness, effective analysis counts, model progression, inference, and robustness support the claims.
@@ -17,6 +18,10 @@ Review matters relevant to the central question:
 - Whether the main findings are explicit and supported, with precise qualifications in the appropriate places; apply the defensive-writing check in the writing reference.
 
 Classify issues as required, suggested, or for discussion by material impact. Give location, observation/evidence, consequence, and a concrete change. Ask only for current decisions. Judge empirical contributions without demanding a new theory from every paper. Do not add databases/models merely for novelty, guarantee acceptance, or invent acceptance probabilities.
+
+Write review comments in natural, restrained language consistent with the manuscript's abstract. For each point, present the relevant passage, data, or methodological evidence, explain its significance, and then give a proportionate judgment and revision. Use orderly points and coherent explanations rather than isolated verdicts or a report-like accumulation of technical details.
+
+Focus on issues that materially affect validity, interpretation, reproducibility, or clarity. Identify minor stylistic preferences as optional or omit them when they add little value; do not turn personal wording preferences into mandatory revisions or new analyses. Keep the reasoning consistent across comments and with the evidence, while addressing genuine substantive errors directly.
 
 ## 2. Revision loops and completion
 

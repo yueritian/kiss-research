@@ -51,21 +51,23 @@ Distinguish existing findings from analyses still planned. Reuse valid prior app
 
 ## 4. Clear academic prose
 
-- An abstract states purpose, essential methods, main findings, and the conclusion. Readers should understand what was found without technical details obscuring it.
-- Results state the concrete observation before its statistical support. Headings reflect content, and prominence follows the central question. Do not leave readers to derive the main argument from a list of coefficients.
-- Explain comparison groups, base terms, each model's additions, and cumulative variables. Survey weighting changes contributions of sampled observations; adding covariates changes model conditions. Explain the distinction accurately.
-- Discussion explains findings, links them to prior understanding, and states evidence-supported implications. Conclusions answer the question. Keep description, association, causation, and practical recommendations distinct; do not present untested interventions as effective.
-- Remove empty self-evaluation such as claims that the paper's progression makes its conclusions well structured. Replace it with a concrete population, comparison, finding, or explanation.
-- Trim uninformative transitions, repetitive summaries, and slogans. Preserve precise terms and necessary qualifications; mechanical synonym replacement or universal sentence shortening is not editing judgment.
-- Evaluate empirical contributions through specific added knowledge. Do not demand a new theory from every empirical paper or add datasets, models, and significant results merely to suggest novelty.
+Use natural, measured academic language throughout the abstract and manuscript. Develop judgments from relevant evidence and reasoning, with an orderly structure and consistent claims.
+
+- **Evidence before conclusions.** Establish the comparison, relevant observations, and supporting data or literature, then explain the inference. Avoid an isolated verdict-like sentence as the opening or substitute for reasoning. Select the evidence that matters rather than preceding each conclusion with a technical inventory.
+- **Clear organization.** Structure paragraphs and useful bullet points around the question, with one coherent argument per point. Use connected prose where it improves the reading flow; informative headings guide the reader without replacing the argument.
+- **Restrained wording.** An abstract states purpose, essential methods, key evidence, and a proportionate conclusion. Maintain the same measured tone in results, discussion, conclusion, and academic assessments; the strength of the wording follows the evidence.
+- **Proportionate technical detail.** Explain comparison groups, base terms, model additions, and cumulative variables clearly. Distinguish survey weighting from adding covariates. Keep details needed to understand and judge the study in methods and relevant tables; place extended diagnostics and execution records in supporting material instead of stacking them in the narrative.
+- **Consistent reasoning.** Check that terms, populations, sample denominators, comparisons, numerical results, and the strength of claims agree across sections. Explain apparent differences caused by samples, models, or measurement rather than leaving contradictory statements.
+- **Natural expression.** Use specific observations and explanations in place of self-praise, slogans, formulaic AI-style phrasing, empty transitions, and repetitive summaries. Preserve precise terminology and necessary qualifications; edit for meaning rather than mechanically swapping words or shortening every sentence.
+- **An answer supported by the study.** Discussion explains findings against prior work and the conclusion answers the question. Distinguish description, association, causation, and practical recommendations. Evaluate an empirical contribution through the knowledge it adds; further methods or data should serve an actual research need.
 
 Place baseline information and tables/figures essential to the main conclusion in the manuscript; supplements hold additional detail. Follow the analysis specification for figures. Language, length, sections, and style follow user and journal needs rather than a default journal family.
 
 ## 5. Avoiding defensive writing
 
-Organize the manuscript around the research question and its answer: **finding → evidence → interpretation → necessary qualification**.
+Organize the manuscript around the research question and its answer: **relevant evidence and observations → reasoning → measured conclusion → necessary qualification**.
 
-- State the main finding explicitly before explaining what it means. Give effect sizes, direction, uncertainty, and context as relevant; let readers see the result and the scope together.
+- Present the observations, effect sizes, directions, and necessary uncertainty supporting a judgment before interpreting them. Use the relevant evidence to develop a proportionate conclusion and make its scope clear.
 - Use precise qualifications such as “was associated with” for observational evidence. Repeated disclaimers about causation add little when the wording already expresses the correct inference.
 - Explain design restrictions, sample definitions, measurement limits, and preregistration status in the appropriate methods or limitations sections. Repeat a restriction near a finding only when it materially changes that finding's interpretation.
 - Replace blanket self-dismissal, such as saying a study is “merely exploratory” or that no clear conclusion can be drawn despite informative findings, with the specific finding and the actual source of uncertainty.
